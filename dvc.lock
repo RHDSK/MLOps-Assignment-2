@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python src/train.py
+    deps:
+    - path: data/WA_Fn-UseC_-Telco-Customer-Churn.csv
+      hash: md5
+      md5: 0f9de68e012bd3aed5fa7cdc9fc421af
+      size: 977501
+    - path: src/train.py
+      hash: md5
+      md5: 64b7a4c6cf62cc1e80e5396dfe69b670
+      size: 3121
+    outs:
+    - path: models/best_model.pkl
+      hash: md5
+      md5: 0f2e0c2aa177aad3944128389399a7c3
+      size: 2079
